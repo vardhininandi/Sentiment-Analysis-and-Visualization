@@ -1,0 +1,10 @@
+
+This project performs Exploratory Data Analysis (EDA) on a Twitter sentiment dataset to understand public opinion towards various brands or topics. Libraries like pandas, matplotlib, and wordcloud are used to clean, analyze, and visualize the data.
+
+Duplicate and missing tweets were removed. Sentiment distribution was explored overall and per brand/topic. Word clouds were generated to show the most common words in positive and negative tweets.
+
+The following visualizations were created:
+
+Bar charts (sentiment distribution)
+
+Word clouds for positive and negative tweets
